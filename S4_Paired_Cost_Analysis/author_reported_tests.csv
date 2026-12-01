@@ -1,0 +1,3 @@
+scale,n_paired_base_instances,test,adjustment,exact_p_fraction,exact_p_decimal,p_four_decimals,source
+Medium,10,two-sided exact Wilcoxon signed-rank,unadjusted,1/512,0.001953125,0.0020,author-reported
+Large,10,two-sided exact Wilcoxon signed-rank,unadjusted,1/256,0.00390625,0.0039,author-reported

@@ -1,0 +1,33 @@
+{
+  "instances_screened": 30,
+  "instances_with_stations": 29,
+  "triggered_with_2plus_options": 14,
+  "candidates": 47,
+  "scoring_scenarios": 30,
+  "test_scenarios": 500,
+  "settings": {
+    "occupation_probability": 0.95,
+    "hidden_damage_probability": 0.1,
+    "waiting_min": 35.0,
+    "waiting_max": 75.0
+  },
+  "chosen_differs_from_default": 10,
+  "mean_total_cost": {
+    "realized_tie": 41,
+    "concordant": 14,
+    "discordant": 4,
+    "selected_minus_default_mean": -0.02431905567755166
+  },
+  "cvar90": {
+    "realized_tie": 50,
+    "concordant": 5,
+    "discordant": 4,
+    "selected_minus_default_mean": -0.3350632263346987
+  },
+  "failure_pct": {
+    "realized_tie": 57,
+    "concordant": 1,
+    "discordant": 1,
+    "selected_minus_default_mean": 0.0
+  }
+}

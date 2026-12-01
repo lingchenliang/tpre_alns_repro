@@ -1,0 +1,51 @@
+{
+  "attempted_instances": 30,
+  "infeasible_initial_plans": 1,
+  "planned_station_stops": 96,
+  "represented_instances": 11,
+  "eligible_stops": 12,
+  "candidate_assignments": 29,
+  "candidate_scenario_rollouts": 14500,
+  "assigned_activations": 584,
+  "candidates_ever_activated": 19,
+  "selected_different_from_default": 6,
+  "nominal_failure_share_over_half": 0,
+  "highest_vulnerability": 1,
+  "both_trigger_criteria": 0,
+  "mean_total_cost": {
+    "concordant": 10,
+    "discordant": 8,
+    "realized_tie": 5,
+    "score_tie": 0,
+    "selected_better_than_default": 1,
+    "selected_same_as_default": 9,
+    "selected_worse_than_default": 2,
+    "selected_at_min_including_ties": 9,
+    "mean_selected_minus_default_over_instances": 0.7307102185418031,
+    "mean_selected_minus_default_over_stops": 0.6874497472280533
+  },
+  "cvar90": {
+    "concordant": 10,
+    "discordant": 8,
+    "realized_tie": 5,
+    "score_tie": 0,
+    "selected_better_than_default": 1,
+    "selected_same_as_default": 9,
+    "selected_worse_than_default": 2,
+    "selected_at_min_including_ties": 10,
+    "mean_selected_minus_default_over_instances": 1.1246687895831078,
+    "mean_selected_minus_default_over_stops": 1.0756886534993935
+  },
+  "failure_pct": {
+    "concordant": 0,
+    "discordant": 0,
+    "realized_tie": 23,
+    "score_tie": 0,
+    "selected_better_than_default": 0,
+    "selected_same_as_default": 12,
+    "selected_worse_than_default": 0,
+    "selected_at_min_including_ties": 12,
+    "mean_selected_minus_default_over_instances": 0.0,
+    "mean_selected_minus_default_over_stops": 0.0
+  }
+}

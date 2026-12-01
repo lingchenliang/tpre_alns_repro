@@ -1,0 +1,55 @@
+{
+  "repeats": 3,
+  "timer": "time.perf_counter",
+  "hardware": "Intel Core i7-13790F, Windows 10 Pro 22H2",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "unique_routes": 400,
+  "scenarios_per_route": 50,
+  "computed_samples": 20000,
+  "mean_route_length_stops": 7.9975,
+  "mean_station_visits_per_route": 1.4475,
+  "sample_content_sha256": "3681e16d5b1dca3697844394aea813efdb3a50f0c4203e0e2ac8b7ca922d5ff0",
+  "seconds": {
+    "input_generation": {
+      "runs_s": [
+        2.6150798001908697,
+        2.635549300001003,
+        2.601380899955984
+      ],
+      "median_s": 2.6150798001908697,
+      "min_s": 2.601380899955984,
+      "max_s": 2.635549300001003
+    },
+    "feasible_route_construction": {
+      "runs_s": [
+        3.45110149984248,
+        3.516334899875801,
+        3.500430399988545
+      ],
+      "median_s": 3.500430399988545,
+      "min_s": 3.45110149984248,
+      "max_s": 3.516334899875801
+    },
+    "feature_and_label_construction": {
+      "runs_s": [
+        38.569582100230036,
+        39.084127800073475,
+        38.06474540004274
+      ],
+      "median_s": 38.569582100230036,
+      "min_s": 38.06474540004274,
+      "max_s": 39.084127800073475
+    },
+    "total_preparation": {
+      "runs_s": [
+        44.63822870000149,
+        45.23863869998604,
+        44.169169200002216
+      ],
+      "median_s": 44.63822870000149,
+      "min_s": 44.169169200002216,
+      "max_s": 45.23863869998604
+    }
+  }
+}

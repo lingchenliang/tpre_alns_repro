@@ -1,0 +1,28 @@
+{
+  "training_samples": 3200,
+  "validation_samples": 800,
+  "test_samples": 800,
+  "training_instances": [
+    "training_000_C25",
+    "training_001_C25",
+    "training_002_C25",
+    "training_003_C25",
+    "training_004_C25",
+    "training_008_C25",
+    "training_009_C25",
+    "training_010_C25"
+  ],
+  "validation_instances": [
+    "training_005_C25",
+    "training_007_C25"
+  ],
+  "test_instances": [
+    "training_006_C25",
+    "training_011_C25"
+  ],
+  "physical_scales": {
+    "dmax": 141.4213562373095,
+    "tmax": 217.57131728816847,
+    "lmax_route": 22.0
+  }
+}

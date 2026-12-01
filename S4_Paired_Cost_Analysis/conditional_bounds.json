@@ -1,0 +1,61 @@
+{
+  "status": "conditional_on_reported_means_and_sample_sds",
+  "rows": {
+    "Medium": {
+      "n_pairs": 10,
+      "summary_mean_tpre_minus_full_cu": -132.9,
+      "summary_sample_sd_cu": 58.4,
+      "rounding_robust_R_lower": 8.516319557316589,
+      "required_R_exceeds": 8,
+      "minimum_number_of_instances_favoring_tpre": 9,
+      "admissible_unadjusted_p": [
+        {
+          "fraction": "1/512",
+          "decimal": 0.001953125
+        },
+        {
+          "fraction": "1/256",
+          "decimal": 0.00390625
+        }
+      ],
+      "conservative_raw_p_upper": {
+        "fraction": "1/256",
+        "decimal": 0.00390625
+      },
+      "admissible_rank_biserial_tpre_minus_full": [
+        -1,
+        -0.9636363636363636
+      ]
+    },
+    "Large": {
+      "n_pairs": 10,
+      "summary_mean_tpre_minus_full_cu": -376.8,
+      "summary_sample_sd_cu": 149.6,
+      "rounding_robust_R_lower": 8.756564704270602,
+      "required_R_exceeds": 8,
+      "minimum_number_of_instances_favoring_tpre": 9,
+      "admissible_unadjusted_p": [
+        {
+          "fraction": "1/512",
+          "decimal": 0.001953125
+        },
+        {
+          "fraction": "1/256",
+          "decimal": 0.00390625
+        }
+      ],
+      "conservative_raw_p_upper": {
+        "fraction": "1/256",
+        "decimal": 0.00390625
+      },
+      "admissible_rank_biserial_tpre_minus_full": [
+        -1,
+        -0.9636363636363636
+      ]
+    }
+  },
+  "family_of_two_conservative_adjusted_p_upper": {
+    "fraction": "1/128",
+    "decimal": 0.0078125
+  }
+}
